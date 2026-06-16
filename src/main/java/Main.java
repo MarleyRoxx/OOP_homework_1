@@ -9,9 +9,9 @@ public class Main {
         post.surname = "Ivanov";
         post.subscription = true;
         post.birthdate = new FormDate();
-        post.birthdate.day = "13";
-        post.birthdate.month = "6";
-        post.birthdate.year = "1999";
+        post.birthdate.day = 13;
+        post.birthdate.month = 6;
+        post.birthdate.year = 1999;
 
     }
 }
